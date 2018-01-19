@@ -10,6 +10,8 @@ There are three microservices:
 * streamctl
 * frontend
 
+All three of these microservices work together as described under their sections.
+
 ## streamlet
 
 A _streamlet_ is a containerized service. It has three ports exposed:
